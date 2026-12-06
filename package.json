@@ -1,6 +1,17 @@
 {
-  "name": "opencode-linear-plugin",
+  "name": "@morozinc/opencode-linear-plugin",
   "version": "0.1.0",
+  "license": "MIT",
+  "repository": "git+https://github.com/ShiftHackZ/opencode-linear-plugin.git",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "linear"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
   "description": "Manage multiple Linear OAuth accounts in OpenCode Desktop using the official Linear MCP server.",
   "type": "module",
   "exports": {
@@ -8,11 +19,15 @@
     "./gui-experimental": "./dist/gui-experimental.cjs",
     "./rpc": "./src/rpc.ts"
   },
-  "files": ["src", "dist"],
+  "files": [
+    "src",
+    "dist",
+    "docs/screenshots"
+  ],
   "scripts": {
     "build": "vite build",
     "check": "tsc --noEmit",
-    "prepack": "npm run build"
+    "prepack": "npm run check && npm run build"
   },
   "dependencies": {
     "@opencode/plugin": "2.4.3",

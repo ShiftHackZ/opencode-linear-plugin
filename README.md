@@ -4,7 +4,15 @@ Use more than one Linear account or workspace from OpenCode Desktop. Each
 connection has its own alias, OAuth sign-in, and tools from
 [Linear’s official MCP server](https://linear.app/docs/mcp).
 
-## Install locally
+## Quick install
+
+For OpenCode Desktop V2, install the plugin from [npm](https://www.npmjs.com/package/@morozinc/opencode-linear-plugin):
+
+```sh
+opencode plugin add @morozinc/opencode-linear-plugin
+```
+
+## Build from source
 
 Requires OpenCode Desktop V2 and Node.js 20.19+ or 22.12+. The plugin was
 built against OpenCode 2.4.3 and uses its experimental Desktop plugin API.
@@ -52,7 +60,6 @@ server name, and connection settings.
 
 [MIT License](LICENSE). Developed by [Moroz Inc.](https://moroz.cc).
 
-Inspired by the [eLLMsha Linear plugin](https://github.com/ShiftHackZ/ellmsha/tree/main/plugins/linear).
 Logo from [Simple Icons](https://simpleicons.org/).
 
 This project is not affiliated with OpenCode or Anomaly.
