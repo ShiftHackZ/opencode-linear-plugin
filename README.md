@@ -6,16 +6,18 @@ connection has its own alias, OAuth sign-in, and tools from
 
 ## Quick install
 
-For OpenCode Desktop V2, install the plugin from [npm](https://www.npmjs.com/package/@morozinc/opencode-linear-plugin):
+For OpenCode Desktop 2.6.4, install the Rune version from [npm](https://www.npmjs.com/package/@morozinc/opencode-linear-plugin):
 
 ```sh
-opencode plugin add @morozinc/opencode-linear-plugin
+opencode plugin add @morozinc/opencode-linear-plugin@0.2.0
 ```
+
+Enable **Linear** when prompted. It uses `server-write` for account RPCs and
+OpenCode’s built-in sign-in and credential management.
 
 ## Build from source
 
-Requires OpenCode Desktop V2 and Node.js 20.19+ or 22.12+. The plugin was
-built against OpenCode 2.4.3 and uses its experimental Desktop plugin API.
+Desktop loads the Rune source in `gui/` directly.
 
 ```sh
 cd opencode-linear-plugin
@@ -39,10 +41,11 @@ Keep your other plugin entries and settings.
 1. Select OpenCode Desktop’s own server. Open **Settings > Linear** or choose
    **Linear** from the command palette.
 2. Add an alias such as `work`. Enable **Read-only access** if you only need to
-   look up issues.
-3. Choose **Sign in** from the connection’s menu. Check the Linear account and
+   look up issues. Select **Add account**.
+3. Choose **Manage > Sign in**. Check the Linear account and
    workspace on the consent screen. Switch accounts or use a separate browser
-   profile if needed. The alias is just a local label.
+   profile if needed. If the callback page fails to load, paste its full URL
+   into the sign-in dialog and select **Complete sign-in**.
 4. Name the alias in chat: “Using Linear work, show my open issues.” If more
    than one connection fits a request, OpenCode asks which one to use.
 
